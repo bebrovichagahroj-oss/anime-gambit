@@ -4,11 +4,16 @@
 
 ## Скачать
 
-**[⬇ Скачать AnimeGambit-Windows.zip](https://github.com/bebrovichagahroj-oss/anime-gambit/releases/latest/download/AnimeGambit-Windows.zip)**
+Последняя версия: **[v2.0.0](https://github.com/bebrovichagahroj-oss/anime-gambit/releases/latest)**
+
+- **[⬇ AnimeGambit-Windows-v2.zip](https://github.com/bebrovichagahroj-oss/anime-gambit/releases/latest/download/AnimeGambit-Windows-v2.zip)** — сама игра
+- [AnimeGambit-PWA-sources-v2.zip](https://github.com/bebrovichagahroj-oss/anime-gambit/releases/latest/download/AnimeGambit-PWA-sources-v2.zip) — исходники PWA-версии
+
+Старая версия: [v1.0.0](https://github.com/bebrovichagahroj-oss/anime-gambit/releases/tag/v1.0.0)
 
 ## Установка
 
-1. Скачай архив `AnimeGambit-Windows.zip`
+1. Скачай архив `AnimeGambit-Windows-v2.zip`
 2. Распакуй его в любую папку
 3. Запусти `AnimeGambit.exe` из папки `AnimeGambit-win32-x64`
 
